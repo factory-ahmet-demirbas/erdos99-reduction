@@ -1,0 +1,8 @@
+'OMA.R_Erdos99_erdos_99_R3.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.SiteCheck.H1_iff_FP19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.SiteCheck.H2_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.SiteCheck.H3_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.SiteCheck.H4_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.SiteCheck.target_of_FP19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.SiteCheck.H1_iff_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIMED Reduction.SiteCheck exit=0 wall=96s user=4s sys=30s peak_rss=4341MB

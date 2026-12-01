@@ -1,0 +1,9 @@
+'E99.Reduction.target_of_FP19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.FP19_iff_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.exists_forall_lt_of_isContactMinimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.exists_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.target_of_FP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.FP_iff_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.FP19_iff_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.FP19_iff_skeleton_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIMED Reduction.Main exit=0 wall=109s user=8s sys=27s peak_rss=4432MB

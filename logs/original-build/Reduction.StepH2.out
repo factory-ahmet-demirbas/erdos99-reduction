@@ -1,0 +1,2 @@
+'E99.Reduction.StepH2.holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIMED Reduction.StepH2 exit=0 wall=92s user=4s sys=28s peak_rss=4307MB

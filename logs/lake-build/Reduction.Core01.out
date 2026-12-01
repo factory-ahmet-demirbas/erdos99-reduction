@@ -1,0 +1,196 @@
+⚠ [8991/8991] Built Reduction.Core01 (141s)
+warning: SRC/Reduction/Core01.lean:22:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: SRC/Reduction/Core01.lean:71:16: `ENat.coe_lt_top` has been deprecated: Use `ENat.natCast_lt_top` instead
+warning: SRC/Reduction/Core01.lean:71:36: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SRC/Reduction/Core01.lean:71:71: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SRC/Reduction/Core01.lean:71:36: Unused tactic linter: `exact WithTop.coe_lt_top (0 : ℕ)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SRC/Reduction/Core01.lean:71:71: Unused tactic linter: `simp` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SRC/Reduction/Core01.lean:145:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:324:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:480:16: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:1304:25: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: SRC/Reduction/Core01.lean:1308:21: `Set.Finite.diff` has been deprecated: Use `Set.Finite.sdiff` instead
+warning: SRC/Reduction/Core01.lean:1503:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:1504:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:1563:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:1651:8: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: SRC/Reduction/Core01.lean:1678:25: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: SRC/Reduction/Core01.lean:1701:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:1716:11: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: SRC/Reduction/Core01.lean:1719:12: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+warning: SRC/Reduction/Core01.lean:1840:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:1886:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:1963:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:2029:36: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: SRC/Reduction/Core01.lean:2032:39: `Set.diff_subset_diff_left` has been deprecated: Use `Set.sdiff_subset_sdiff_left` instead
+warning: SRC/Reduction/Core01.lean:2043:38: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: SRC/Reduction/Core01.lean:2087:36: `Set.encard_diff_singleton_add_one` has been deprecated: Use `Set.encard_sdiff_singleton_add_one` instead
+warning: SRC/Reduction/Core01.lean:2183:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:2223:4: `IsEmbedding.isDiscrete_range` has been deprecated: Use `Topology.IsInducing.isDiscrete_range` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.isDiscrete_range` to `Topology.IsInducing.isDiscrete_range x`).
+warning: SRC/Reduction/Core01.lean:2514:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:2646:17: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: SRC/Reduction/Core01.lean:2783:17: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: SRC/Reduction/Core01.lean:2988:41: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: SRC/Reduction/Core01.lean:2999:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SRC/Reduction/Core01.lean:3007:41: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: SRC/Reduction/Core01.lean:3182:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SRC/Reduction/Core01.lean:3185:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SRC/Reduction/Core01.lean:3326:52: `ENat.coe_ne_top` has been deprecated: Use `ENat.natCast_ne_top` instead
+warning: SRC/Reduction/Core01.lean:3330:13: `ENat.coe_ne_top` has been deprecated: Use `ENat.natCast_ne_top` instead
+warning: SRC/Reduction/Core01.lean:3348:11: `ENat.coe_ne_top` has been deprecated: Use `ENat.natCast_ne_top` instead
+warning: SRC/Reduction/Core01.lean:3388:15: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: SRC/Reduction/Core01.lean:3423:41: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: SRC/Reduction/Core01.lean:3455:9: `Set.diff_singleton_eq_self` has been deprecated: Use `Set.sdiff_singleton_eq_self` instead
+warning: SRC/Reduction/Core01.lean:3462:52: `Set.diff_diff` has been deprecated: Use `Set.sdiff_sdiff` instead
+warning: SRC/Reduction/Core01.lean:3642:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:3748:41: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: SRC/Reduction/Core01.lean:3820:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:3922:50: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: SRC/Reduction/Core01.lean:3939:40: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: SRC/Reduction/Core01.lean:3945:12: `Set.diff_subset_diff_left` has been deprecated: Use `Set.sdiff_subset_sdiff_left` instead
+warning: SRC/Reduction/Core01.lean:4106:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:4157:12: `SimpleGraph.Walk.nil_iff_eq_nil` has been deprecated: Use `SimpleGraph.Walk.eq_nil_iff_nil` instead
+
+Note: The updated constant has a different type:
+  ∀ {V : Type u} {G : SimpleGraph V} {v : V} {p : G.Walk v v}, p = SimpleGraph.Walk.nil ↔ p.Nil
+instead of
+  ∀ {V : Type u} {G : SimpleGraph V} {v : V} {p : G.Walk v v}, p.Nil ↔ p = SimpleGraph.Walk.nil
+warning: SRC/Reduction/Core01.lean:4718:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: SRC/Reduction/Core01.lean:4734:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: SRC/Reduction/Core01.lean:4802:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: SRC/Reduction/Core01.lean:4804:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:4824:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: SRC/Reduction/Core01.lean:4957:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SRC/Reduction/Core01.lean:5344:54: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+Build completed successfully (8991 jobs).
+TIMED Reduction.Core01 exit=0 wall=149s user=132s sys=37s peak_rss=4033MB

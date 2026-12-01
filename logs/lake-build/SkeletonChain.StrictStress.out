@@ -1,0 +1,6 @@
+⚠ [8991/8991] Built SkeletonChain.StrictStress (109s)
+warning: SRC/SkeletonChain/StrictStress.lean:48:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+Build completed successfully (8991 jobs).
+TIMED SkeletonChain.StrictStress exit=0 wall=120s user=18s sys=34s peak_rss=4046MB

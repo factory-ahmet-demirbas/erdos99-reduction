@@ -1,0 +1,7 @@
+'Erdos99.theoremER' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos99.theoremE_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos99.theoremE_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos99.theoremE_deficit_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos99.theoremE_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos99.theoremE_skeleton_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIMED Reduction.RobustMain exit=0 wall=118s user=6s sys=24s peak_rss=4438MB

@@ -1,0 +1,5 @@
+'E99.Reduction.target_of_FP19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.FP19_iff_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.StepH2.holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.StepH3.holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99.Reduction.StepH4.holds' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,633 @@
+{
+ "comment": "The 25 Lean modules of this repository in a valid build order, the order of build-all.sh. bytes and sha256 are those of the files of this repository. before_comment_edits gives bytes and sha256 of each file as it was in the original build and in the second build; the files of this repository differ from those by comments only (CHECKS.md). original_build is the result of the original build of that earlier text: one call of lean 4.33.1 per module on a computer with 4 CPUs and 7.9 GB of memory; wall_s is wall seconds; peak_rss_mb counts the Mathlib files that Lean maps into memory.",
+ "lean": "4.33.1",
+ "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+ "modules": [
+  {
+   "order": 1,
+   "module": "SkeletonChain.Interface",
+   "file": "SRC/SkeletonChain/Interface.lean",
+   "bytes": 5272,
+   "sha256": "5d35050409a40832c1ee9ed23966c5d8d6c1236566ccd19b73c9b1bba6aae051",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib"
+   ],
+   "before_comment_edits": {
+    "bytes": 4588,
+    "sha256": "dea1cd66f0f274a6be99d185315b0950c34617697f7f7a3f8c5dc38474f860f5"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 120,
+    "user_s": 5,
+    "sys_s": 28,
+    "peak_rss_mb": 4501,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 2,
+   "module": "SkeletonChain.ContactMinimal",
+   "file": "SRC/SkeletonChain/ContactMinimal.lean",
+   "bytes": 39803,
+   "sha256": "c63bea37cd55ac75ffd0e4af2c97c8c9e9096c437cc0c43d9f974c8c0ac992cb",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "SkeletonChain.Interface"
+   ],
+   "before_comment_edits": {
+    "bytes": 39793,
+    "sha256": "38b8b34509884fae0997daa01c7bef9d254a846123bb23e325195504f14e23b4"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 76,
+    "user_s": 19,
+    "sys_s": 28,
+    "peak_rss_mb": 4489,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 3,
+   "module": "SkeletonChain.StrictStress",
+   "file": "SRC/SkeletonChain/StrictStress.lean",
+   "bytes": 56872,
+   "sha256": "18f0c9ce5ed008ae02e8cb5ec41b654bb01db67ac2176ad458d45500c0b968d6",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "SkeletonChain.ContactMinimal"
+   ],
+   "before_comment_edits": {
+    "bytes": 56834,
+    "sha256": "54fb2105f37011074c1844019f7a3d29fbbac89000fea7c534991c0c0b3b3a7b"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 82,
+    "user_s": 16,
+    "sys_s": 30,
+    "peak_rss_mb": 4486,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 4,
+   "module": "SkeletonChain.SkeletonRelease",
+   "file": "SRC/SkeletonChain/SkeletonRelease.lean",
+   "bytes": 82036,
+   "sha256": "c0bed0bc3338b6413888a5fa75e7aec1fa5488863f95a31f0147e47111f92cb1",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "SkeletonChain.StrictStress"
+   ],
+   "before_comment_edits": {
+    "bytes": 81237,
+    "sha256": "e4ea71deba456e944ae6cd8e218567a400be95b53f57d4086b9293a1f699743f"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 133,
+    "user_s": 77,
+    "sys_s": 30,
+    "peak_rss_mb": 4489,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 5,
+   "module": "SkeletonChain.SkeletonEHyp",
+   "file": "SRC/SkeletonChain/SkeletonEHyp.lean",
+   "bytes": 125253,
+   "sha256": "1f29cf19d6543c42b9b9456c4035360fe9d207741e756199a68b08643f631cc0",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "SkeletonChain.SkeletonRelease"
+   ],
+   "before_comment_edits": {
+    "bytes": 124321,
+    "sha256": "2ac8dc3e42d9fd7c70f5411f49f3e1c0d0624adcfec6b580d5e79e52868ad6b7"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 98,
+    "user_s": 50,
+    "sys_s": 30,
+    "peak_rss_mb": 4445,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 6,
+   "module": "SkeletonChain.SkeletonSecondOrderA",
+   "file": "SRC/SkeletonChain/SkeletonSecondOrderA.lean",
+   "bytes": 209310,
+   "sha256": "9d89ce1d91aa0d5387860f0fde2e05d4d8bdd863ff347223103bcc35c23ceb05",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib"
+   ],
+   "before_comment_edits": {
+    "bytes": 208532,
+    "sha256": "fa6773b17632a23201ad67fa2c57eebdeaf4229b56ab248f1eaf8274a1abedeb"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 235,
+    "user_s": 227,
+    "sys_s": 34,
+    "peak_rss_mb": 4463,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 7,
+   "module": "SkeletonChain.SkeletonSecondOrderB",
+   "file": "SRC/SkeletonChain/SkeletonSecondOrderB.lean",
+   "bytes": 204376,
+   "sha256": "af78c5d00eed4931d6069de7f2cd33c0080ff82bf905da7b31949933133f32a7",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "SkeletonChain.SkeletonSecondOrderA"
+   ],
+   "before_comment_edits": {
+    "bytes": 203615,
+    "sha256": "fba43a149aebc6d03d91d5ff998ff0a6136787f50ffd3e169e92894f39cecfd3"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 110,
+    "user_s": 104,
+    "sys_s": 33,
+    "peak_rss_mb": 4355,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 8,
+   "module": "SkeletonChain.SkeletonGlue",
+   "file": "SRC/SkeletonChain/SkeletonGlue.lean",
+   "bytes": 8609,
+   "sha256": "07abc7d8c7e463a2c91fc92a0f6b63be59b079a445f3af9e3c4cda3f63785d58",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "SkeletonChain.SkeletonEHyp",
+    "SkeletonChain.SkeletonSecondOrderB"
+   ],
+   "before_comment_edits": {
+    "bytes": 8608,
+    "sha256": "2fc2f31f438b45d8462d4bf37321e928af1da50776769154da41d88b7ab8f385"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 78,
+    "user_s": 5,
+    "sys_s": 29,
+    "peak_rss_mb": 4414,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 9,
+   "module": "SkeletonChain.PointwiseStress",
+   "file": "SRC/SkeletonChain/PointwiseStress.lean",
+   "bytes": 22342,
+   "sha256": "6787bf0b207fea741f4218a744bf44d144ad07c127412a29f088ebadcfc88038",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "SkeletonChain.SkeletonEHyp"
+   ],
+   "before_comment_edits": {
+    "bytes": 22384,
+    "sha256": "d70a19e2b7463a7852a1dcf45f7123a887f55bf2453af06e968d200c4ecca651"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 82,
+    "user_s": 10,
+    "sys_s": 29,
+    "peak_rss_mb": 4492,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 10,
+   "module": "SkeletonChain.SkeletonMain",
+   "file": "SRC/SkeletonChain/SkeletonMain.lean",
+   "bytes": 5507,
+   "sha256": "84232143980bc61b4291d154804774a8ecbd81481469063a0ece7f00098056f8",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "SkeletonChain.SkeletonGlue",
+    "SkeletonChain.PointwiseStress"
+   ],
+   "before_comment_edits": {
+    "bytes": 5524,
+    "sha256": "191d985c18546fa0fc4a33c8ac7d7256867f2077ce35e730d5a257d1231ca35b"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 80,
+    "user_s": 5,
+    "sys_s": 30,
+    "peak_rss_mb": 4491,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 11,
+   "module": "Reduction.DensityBound",
+   "file": "SRC/Reduction/DensityBound.lean",
+   "bytes": 46261,
+   "sha256": "193eb9f2341e7b735becc1c04423d90a8ee7d50ea2e47ce0e388fe9ffd853190",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»"
+   ],
+   "before_comment_edits": {
+    "bytes": 45423,
+    "sha256": "1ed7a000d6c6a6fed04c625e6c22cc3b5edf13e8cb8acac0de04e4e7a1881f5e"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 410,
+    "user_s": 26,
+    "sys_s": 21,
+    "peak_rss_mb": 4499,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 12,
+   "module": "Reduction.RobustInterface",
+   "file": "SRC/Reduction/RobustInterface.lean",
+   "bytes": 3680,
+   "sha256": "450ed487c55c9818ba883b806b15ad64afe717901d9c7d542e813d45975c0200",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "SkeletonChain.Interface"
+   ],
+   "before_comment_edits": {
+    "bytes": 3721,
+    "sha256": "c8afcce82011dbf9565cf124c35bc00116c9ad096228aa0b3aadb629f81ffac2"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 69,
+    "user_s": 4,
+    "sys_s": 24,
+    "peak_rss_mb": 4471,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 13,
+   "module": "Reduction.Core01",
+   "file": "SRC/Reduction/Core01.lean",
+   "bytes": 269684,
+   "sha256": "e849186acd24f739bd46844e4261024cce3e610ff490415c252af8aafefbab3b",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "Reduction.RobustInterface"
+   ],
+   "before_comment_edits": {
+    "bytes": 268500,
+    "sha256": "43c4e59ce8ce53d0845f5c29108acad3ddf848f40c454351a6fda89fc1125073"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 126,
+    "user_s": 130,
+    "sys_s": 27,
+    "peak_rss_mb": 4494,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 14,
+   "module": "Reduction.Core02",
+   "file": "SRC/Reduction/Core02.lean",
+   "bytes": 150202,
+   "sha256": "1a72ea00095a4c31f8b6317f27b11b30fb9b39cbaa8ed834fee5236012fb4342",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "Reduction.Core01"
+   ],
+   "before_comment_edits": {
+    "bytes": 149018,
+    "sha256": "c8f8e10dd87525099c0a34ed37758bf22171dbddfc3a4a6179b35ce158b4ffe2"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 141,
+    "user_s": 146,
+    "sys_s": 38,
+    "peak_rss_mb": 4380,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 15,
+   "module": "Reduction.Core03",
+   "file": "SRC/Reduction/Core03.lean",
+   "bytes": 237759,
+   "sha256": "aacc2ede3d1618929f9eb46626ad9a6a91e949f720c5671a5557e808fc677207",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "Reduction.Core02"
+   ],
+   "before_comment_edits": {
+    "bytes": 236575,
+    "sha256": "71987bfba2311973a846a003610a0ccdaff3c950dbac6c3c1a2b8516f39128b3"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 309,
+    "user_s": 137,
+    "sys_s": 53,
+    "peak_rss_mb": 4138,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 16,
+   "module": "Reduction.Core04",
+   "file": "SRC/Reduction/Core04.lean",
+   "bytes": 424715,
+   "sha256": "0387580dbc62ecd974f3543c567fe11bda3c099e9dfcf4cd87c86ff07b8c845c",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "Reduction.Core03"
+   ],
+   "before_comment_edits": {
+    "bytes": 423531,
+    "sha256": "da1d8bb6bae9c779f1e4b41a0c3a3812f7108031d0b40abd051fd093c19d5147"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 137,
+    "user_s": 175,
+    "sys_s": 31,
+    "peak_rss_mb": 4362,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 17,
+   "module": "Reduction.Core05",
+   "file": "SRC/Reduction/Core05.lean",
+   "bytes": 436785,
+   "sha256": "b1315145de590f6160efc43294dc4ec61980180a1060cdfb6bf30659a254f7e8",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "Reduction.Core04"
+   ],
+   "before_comment_edits": {
+    "bytes": 435601,
+    "sha256": "849ccf5f8ceb0c6c719d4c4757f07b0bbf54fec64d2799adc4ae46e757401337"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 368,
+    "user_s": 223,
+    "sys_s": 74,
+    "peak_rss_mb": 4318,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 18,
+   "module": "Reduction.Solution",
+   "file": "SRC/Reduction/Solution.lean",
+   "bytes": 245553,
+   "sha256": "acbd73e51d9494ecf9c0235d2f814d051e68af69dd77f7938574de189bac8150",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "Reduction.Core05"
+   ],
+   "before_comment_edits": {
+    "bytes": 244380,
+    "sha256": "b0cbfda1fd19e9eb3b0ca5be6eded8516deefa491060a6bbe92c3fab9db2c6ab"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 339,
+    "user_s": 315,
+    "sys_s": 46,
+    "peak_rss_mb": 4496,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 19,
+   "module": "Reduction.RobustMain",
+   "file": "SRC/Reduction/RobustMain.lean",
+   "bytes": 9879,
+   "sha256": "58ddda3d6e5a0c993883f9c55665d9212ecca43dba48494cbe195e39e6e4e5a2",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "Reduction.Solution"
+   ],
+   "before_comment_edits": {
+    "bytes": 9886,
+    "sha256": "1dee0d8469ac3f1e78c0a49531308db23d2331317d3e548bf61af08cd269b69a"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 118,
+    "user_s": 6,
+    "sys_s": 24,
+    "peak_rss_mb": 4438,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 20,
+   "module": "Reduction.Main",
+   "file": "SRC/Reduction/Main.lean",
+   "bytes": 15271,
+   "sha256": "ef34d2d1d39b267c476b9decb42f00decca0c9f45c3a349ff2ea6f421ca13cb2",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "SkeletonChain.SkeletonMain",
+    "Reduction.RobustMain",
+    "Reduction.DensityBound"
+   ],
+   "before_comment_edits": {
+    "bytes": 15355,
+    "sha256": "469db636ff4f8894e195ae5fd74545e110bfba2ba0a5e6e43211dda7a3f5a8a8"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 109,
+    "user_s": 8,
+    "sys_s": 27,
+    "peak_rss_mb": 4432,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 21,
+   "module": "OMAReductions.R_Erdos99_erdos_99_R3",
+   "file": "SRC/OMAReductions/R_Erdos99_erdos_99_R3.lean",
+   "bytes": 15015,
+   "sha256": "5d46ba81a7762fe8cd6ad5965135b3ac1e8ce97da8ce36cddec53b147f1d6c3f",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib"
+   ],
+   "before_comment_edits": {
+    "bytes": 14975,
+    "sha256": "6473c2fda7d324af72cd1932bc1621c99d528a261a9b8f877a02fb6769a0e1fa"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 106,
+    "user_s": 9,
+    "sys_s": 28,
+    "peak_rss_mb": 4317,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 22,
+   "module": "Reduction.StepH2",
+   "file": "SRC/Reduction/StepH2.lean",
+   "bytes": 4110,
+   "sha256": "defb5bda50c4e99f8d4d3a9d8e17b631660940cfafd5f803cd9f3b2a0426812e",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "OMAReductions.R_Erdos99_erdos_99_R3",
+    "Reduction.RobustMain"
+   ],
+   "before_comment_edits": {
+    "bytes": 4121,
+    "sha256": "6a1215e944bddf22f1aad581ed9f245454d79f523f4674591cdde16c12069b77"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 92,
+    "user_s": 4,
+    "sys_s": 28,
+    "peak_rss_mb": 4307,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 23,
+   "module": "Reduction.StepH3",
+   "file": "SRC/Reduction/StepH3.lean",
+   "bytes": 6358,
+   "sha256": "52d783d149693ae5aa2d25009408884946518aa31e3ba2f7c9625601cb64d08a",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "OMAReductions.R_Erdos99_erdos_99_R3",
+    "SkeletonChain.SkeletonMain"
+   ],
+   "before_comment_edits": {
+    "bytes": 6369,
+    "sha256": "5aa0b738fd4c117ddc994694ad3be19519de12a0c3c559f6974212d3406915af"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 88,
+    "user_s": 4,
+    "sys_s": 27,
+    "peak_rss_mb": 4368,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 24,
+   "module": "Reduction.StepH4",
+   "file": "SRC/Reduction/StepH4.lean",
+   "bytes": 1086,
+   "sha256": "cde22fdb5eec1465132ce977068db3c1589ae33532f9ce7df65fd9149bbfa74a",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "OMAReductions.R_Erdos99_erdos_99_R3",
+    "Reduction.DensityBound"
+   ],
+   "before_comment_edits": {
+    "bytes": 1097,
+    "sha256": "de7b0a798a8229f7a30b3928dba75ff09be286e582f9952fc7dbd4dc7564e85d"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 103,
+    "user_s": 4,
+    "sys_s": 28,
+    "peak_rss_mb": 4362,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  },
+  {
+   "order": 25,
+   "module": "Reduction.SiteCheck",
+   "file": "SRC/Reduction/SiteCheck.lean",
+   "bytes": 2512,
+   "sha256": "9a276ab5cbb3bf7fa1d3ececd5f492e673edabeb646c12d71fa4365728cc74a3",
+   "imports": [
+    "FormalConjectures.ErdosProblems.«99»",
+    "Mathlib",
+    "OMAReductions.R_Erdos99_erdos_99_R3",
+    "Reduction.Main",
+    "Reduction.StepH2",
+    "Reduction.StepH3",
+    "Reduction.StepH4"
+   ],
+   "before_comment_edits": {
+    "bytes": 2523,
+    "sha256": "acd6439cb7e96f2e7fab301124e64daabdfc788fee98dd94ae476d9e16df2bc2"
+   },
+   "original_build": {
+    "exit": 0,
+    "wall_s": 96,
+    "user_s": 4,
+    "sys_s": 30,
+    "peak_rss_mb": 4341,
+    "errors": 0,
+    "sorry_warnings": 0
+   }
+  }
+ ]
+}

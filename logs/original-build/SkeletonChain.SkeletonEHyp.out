@@ -1,0 +1,10 @@
+SkeletonChain/SkeletonEHyp.lean:97:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+SkeletonChain/SkeletonEHyp.lean:99:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+SkeletonChain/SkeletonEHyp.lean:100:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+TIMED SkeletonChain.SkeletonEHyp exit=0 wall=98s user=50s sys=30s peak_rss=4445MB

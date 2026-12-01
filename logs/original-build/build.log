@@ -1,0 +1,58 @@
+12:58:30 start SkeletonChain.Interface
+13:00:30 TIMED SkeletonChain.Interface exit=0 wall=120s user=5s sys=28s peak_rss=4501MB errors=0 sorry_warnings=0
+13:00:30 start SkeletonChain.ContactMinimal
+13:01:47 TIMED SkeletonChain.ContactMinimal exit=0 wall=76s user=19s sys=28s peak_rss=4489MB errors=0 sorry_warnings=0
+13:01:47 start SkeletonChain.StrictStress
+13:03:09 TIMED SkeletonChain.StrictStress exit=0 wall=82s user=16s sys=30s peak_rss=4486MB errors=0 sorry_warnings=0
+13:03:09 start SkeletonChain.SkeletonRelease
+13:05:22 TIMED SkeletonChain.SkeletonRelease exit=0 wall=133s user=77s sys=30s peak_rss=4489MB errors=0 sorry_warnings=0
+13:05:22 start SkeletonChain.SkeletonEHyp
+13:07:00 TIMED SkeletonChain.SkeletonEHyp exit=0 wall=98s user=50s sys=30s peak_rss=4445MB errors=0 sorry_warnings=0
+13:07:00 start SkeletonChain.SkeletonSecondOrderA
+13:10:55 TIMED SkeletonChain.SkeletonSecondOrderA exit=0 wall=235s user=227s sys=34s peak_rss=4463MB errors=0 sorry_warnings=0
+13:10:55 start SkeletonChain.SkeletonSecondOrderB
+13:12:45 TIMED SkeletonChain.SkeletonSecondOrderB exit=0 wall=110s user=104s sys=33s peak_rss=4355MB errors=0 sorry_warnings=0
+13:12:45 start SkeletonChain.SkeletonGlue
+13:14:03 TIMED SkeletonChain.SkeletonGlue exit=0 wall=78s user=5s sys=29s peak_rss=4414MB errors=0 sorry_warnings=0
+13:14:03 start SkeletonChain.PointwiseStress
+13:15:25 TIMED SkeletonChain.PointwiseStress exit=0 wall=82s user=10s sys=29s peak_rss=4492MB errors=0 sorry_warnings=0
+13:15:25 start SkeletonChain.SkeletonMain
+13:16:45 TIMED SkeletonChain.SkeletonMain exit=0 wall=80s user=5s sys=30s peak_rss=4491MB errors=0 sorry_warnings=0
+13:16:45 done: SkeletonChain: Interface ContactMinimal StrictStress SkeletonRelease SkeletonEHyp SkeletonSecondOrderA SkeletonSecondOrderB SkeletonGlue PointwiseStress SkeletonMain
+19:36:31 start Reduction.DensityBound
+19:43:21 TIMED Reduction.DensityBound exit=0 wall=410s user=26s sys=21s peak_rss=4499MB errors=0 sorry_warnings=0
+19:43:21 start Reduction.RobustInterface
+19:44:31 TIMED Reduction.RobustInterface exit=0 wall=69s user=4s sys=24s peak_rss=4471MB errors=0 sorry_warnings=0
+19:44:31 start Reduction.Core01
+19:46:37 TIMED Reduction.Core01 exit=0 wall=126s user=130s sys=27s peak_rss=4494MB errors=0 sorry_warnings=0
+19:46:37 start Reduction.Core02
+19:48:59 TIMED Reduction.Core02 exit=0 wall=141s user=146s sys=38s peak_rss=4380MB errors=0 sorry_warnings=0
+19:48:59 start Reduction.Core03
+19:54:07 TIMED Reduction.Core03 exit=0 wall=309s user=137s sys=53s peak_rss=4138MB errors=0 sorry_warnings=0
+19:54:07 start Reduction.Core04
+19:56:25 TIMED Reduction.Core04 exit=0 wall=137s user=175s sys=31s peak_rss=4362MB errors=0 sorry_warnings=0
+19:56:25 start Reduction.Core05
+20:02:32 TIMED Reduction.Core05 exit=0 wall=368s user=223s sys=74s peak_rss=4318MB errors=0 sorry_warnings=0
+20:02:32 start Reduction.Solution
+20:08:12 TIMED Reduction.Solution exit=0 wall=339s user=315s sys=46s peak_rss=4496MB errors=0 sorry_warnings=0
+20:08:12 start Reduction.RobustMain
+20:10:11 TIMED Reduction.RobustMain exit=0 wall=118s user=6s sys=24s peak_rss=4438MB errors=0 sorry_warnings=0
+20:10:11 done: Reduction: DensityBound RobustInterface Core01 Core02 Core03 Core04 Core05 Solution RobustMain
+20:14:11 start Reduction.Main
+20:15:59 TIMED Reduction.Main exit=0 wall=109s user=8s sys=27s peak_rss=4432MB errors=0 sorry_warnings=0
+20:15:59 done: Reduction: Main
+20:24:16 start OMAReductions.R_Erdos99_erdos_99_R3
+20:26:03 TIMED OMAReductions.R_Erdos99_erdos_99_R3 exit=0 wall=107s user=9s sys=26s peak_rss=4382MB errors=0 sorry_warnings=0
+20:26:03 done: OMAReductions: R_Erdos99_erdos_99_R3
+20:46:46 start OMAReductions.R_Erdos99_erdos_99_R3
+20:48:32 TIMED OMAReductions.R_Erdos99_erdos_99_R3 exit=0 wall=106s user=9s sys=28s peak_rss=4317MB errors=0 sorry_warnings=0
+20:48:32 done: OMAReductions: R_Erdos99_erdos_99_R3
+20:48:35 start Reduction.StepH2
+20:50:07 TIMED Reduction.StepH2 exit=0 wall=92s user=4s sys=28s peak_rss=4307MB errors=0 sorry_warnings=0
+20:50:07 start Reduction.StepH3
+20:51:35 TIMED Reduction.StepH3 exit=0 wall=88s user=4s sys=27s peak_rss=4368MB errors=0 sorry_warnings=0
+20:51:35 start Reduction.StepH4
+20:53:18 TIMED Reduction.StepH4 exit=0 wall=103s user=4s sys=28s peak_rss=4362MB errors=0 sorry_warnings=0
+20:53:18 start Reduction.SiteCheck
+20:54:54 TIMED Reduction.SiteCheck exit=0 wall=96s user=4s sys=30s peak_rss=4341MB errors=0 sorry_warnings=0
+20:54:54 done: Reduction: StepH2 StepH3 StepH4 SiteCheck

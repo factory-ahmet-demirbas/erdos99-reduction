@@ -1,0 +1,10 @@
+SkeletonChain/SkeletonMain.lean:45:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+SkeletonChain/SkeletonMain.lean:47:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+SkeletonChain/SkeletonMain.lean:48:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+TIMED SkeletonChain.SkeletonMain exit=0 wall=80s user=5s sys=30s peak_rss=4491MB

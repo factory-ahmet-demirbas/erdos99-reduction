@@ -1,0 +1,10 @@
+SkeletonChain/PointwiseStress.lean:40:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+SkeletonChain/PointwiseStress.lean:42:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+SkeletonChain/PointwiseStress.lean:43:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+TIMED SkeletonChain.PointwiseStress exit=0 wall=82s user=10s sys=29s peak_rss=4492MB
